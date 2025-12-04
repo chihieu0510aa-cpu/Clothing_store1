@@ -1,0 +1,241 @@
+[12-Nov-2025 16:02:31 UTC] DB query error for id 473: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 554: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 482: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 547: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 489: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 471: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] No image available for id 554
+[12-Nov-2025 16:02:31 UTC] No image available for id 473
+[12-Nov-2025 16:02:31 UTC] No image available for id 547
+[12-Nov-2025 16:02:31 UTC] No image available for id 482
+[12-Nov-2025 16:02:31 UTC] No image available for id 471
+[12-Nov-2025 16:02:31 UTC] No image available for id 489
+[12-Nov-2025 16:02:31 UTC] DB query error for id 654: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 661: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 609: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 586: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] No image available for id 654
+[12-Nov-2025 16:02:31 UTC] No image available for id 609
+[12-Nov-2025 16:02:31 UTC] No image available for id 661
+[12-Nov-2025 16:02:31 UTC] No image available for id 586
+[12-Nov-2025 16:02:31 UTC] DB query error for id 700: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 647: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 682: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 734: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 668: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] DB query error for id 602: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:31 UTC] No image available for id 700
+[12-Nov-2025 16:02:31 UTC] No image available for id 682
+[12-Nov-2025 16:02:31 UTC] No image available for id 647
+[12-Nov-2025 16:02:31 UTC] No image available for id 602
+[12-Nov-2025 16:02:31 UTC] No image available for id 668
+[12-Nov-2025 16:02:31 UTC] No image available for id 734
+[12-Nov-2025 16:02:33 UTC] DB query error for id 471: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] DB query error for id 473: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] DB query error for id 482: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] No image available for id 471
+[12-Nov-2025 16:02:33 UTC] No image available for id 473
+[12-Nov-2025 16:02:33 UTC] DB query error for id 547: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] No image available for id 482
+[12-Nov-2025 16:02:33 UTC] No image available for id 547
+[12-Nov-2025 16:02:33 UTC] DB query error for id 489: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] No image available for id 489
+[12-Nov-2025 16:02:33 UTC] DB query error for id 554: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] No image available for id 554
+[12-Nov-2025 16:02:33 UTC] DB query error for id 654: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] DB query error for id 609: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] DB query error for id 586: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] DB query error for id 602: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] No image available for id 654
+[12-Nov-2025 16:02:33 UTC] No image available for id 609
+[12-Nov-2025 16:02:33 UTC] No image available for id 586
+[12-Nov-2025 16:02:33 UTC] DB query error for id 661: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] DB query error for id 647: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] No image available for id 602
+[12-Nov-2025 16:02:33 UTC] No image available for id 661
+[12-Nov-2025 16:02:33 UTC] No image available for id 647
+[12-Nov-2025 16:02:33 UTC] DB query error for id 734: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] DB query error for id 668: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] DB query error for id 682: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] DB query error for id 700: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:02:33 UTC] No image available for id 734
+[12-Nov-2025 16:02:33 UTC] No image available for id 682
+[12-Nov-2025 16:02:33 UTC] No image available for id 668
+[12-Nov-2025 16:02:33 UTC] No image available for id 700
+[12-Nov-2025 16:03:07 UTC] DB query error for id 482: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:07 UTC] No image available for id 482
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1263: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1263
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1261: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1262: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1261
+[12-Nov-2025 16:03:29 UTC] No image available for id 1262
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1259: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1260: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1260
+[12-Nov-2025 16:03:29 UTC] No image available for id 1259
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1258: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1257: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1257
+[12-Nov-2025 16:03:29 UTC] No image available for id 1258
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1256: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1255: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1255
+[12-Nov-2025 16:03:29 UTC] No image available for id 1256
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1254: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1253: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1253
+[12-Nov-2025 16:03:29 UTC] No image available for id 1254
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1251: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1249: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1248: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1251
+[12-Nov-2025 16:03:29 UTC] No image available for id 1249
+[12-Nov-2025 16:03:29 UTC] No image available for id 1248
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1250: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1250
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1252: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1252
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1246: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1247: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1246
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1244: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1247
+[12-Nov-2025 16:03:29 UTC] No image available for id 1244
+[12-Nov-2025 16:03:29 UTC] DB query error for id 1245: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:29 UTC] No image available for id 1245
+[12-Nov-2025 16:03:45 UTC] DB query error for id 482: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'field list'
+[12-Nov-2025 16:03:45 UTC] No image available for id 482
+[12-Nov-2025 16:05:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Dico Jr Variation T-Shirt Black1.jpg
+[12-Nov-2025 16:05:48 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Dico Jr Variation T-Shirt Black1.jpg
+[12-Nov-2025 16:07:42 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Dico Jr Variation T-Shirt Black1.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\yamy_signature.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\tải xuống.png
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black28.png
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\taodang.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black26.png
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black27.gif
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black25.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black23.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black22.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black21.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black20.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black19.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black17.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black15.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black18.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black16.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black24.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black14.jpg
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black13.png
+[12-Nov-2025 16:10:37 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black10.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Dico Jr Variation T-Shirt White1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\DirtyCoins Patch In Heart T-Shirt White1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Dico Jr Variation T-Shirt Black1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Dico Fluffy Print T-Shirt Black2.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Dico Fluffy Print T-Shirt Black1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\DirtyCoins Patch In Heart T-Shirt Black1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\DirtyCoins Striped Soccer Jersey Baby Blue White01.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\DirtyCoins Seven Cherry T-Shirt White1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\DirtyCoins Striped Destroy All Print T-Shirt Red Blue1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Flannel Rope Script Embroidery Wash Candy1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\DirtyCoins With Colibri T-Shirt White2.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Flannel Rope Script Embroidery Wash Sand1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Frayed Logo Denim Jacket - Black01.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Soccer Jersey Dico Seven Red Green01.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Knit Polo Premium Garment White Green1.jpg
+[12-Nov-2025 16:10:43 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patches Relaxed Hoodie Grey01.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\yamy_signature.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black27.gif
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\tải xuống.png
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\taodang.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black26.png
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black28.png
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black25.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black24.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black21.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black23.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black22.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black19.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black18.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black20.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black15.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black16.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black17.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black14.jpg
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black13.png
+[12-Nov-2025 16:10:50 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black10.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black08.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black09.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black04.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black05.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black06.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black07.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black03.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Logo Cap - Black4.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black01.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Patch Crochet Polo Black02.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Logo Cap - Black5.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Logo Cap - Black3.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Logo Cap - Black1.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Embroidery Relaxed Denim Pants8.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Logo Cap - Black2.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Embroidery Relaxed Denim Pants6.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Embroidery Relaxed Denim Pants7.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Embroidery Relaxed Denim Pants5.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Embroidery Relaxed Denim Pants4.jpg
+[12-Nov-2025 16:10:58 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Embroidery Relaxed Denim Pants3.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Embroidery Relaxed Denim Pants2.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Y Embroidery Relaxed Denim Pants1.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Wavy Dico Jr Mesh Cap - Black6.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Wavy Dico Jr Mesh Cap - Black5.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Wavy Dico Jr Mesh Cap - Black4.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Wavy Dico Jr Mesh Cap - Black7.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Wavy Dico Jr Mesh Cap - Black2.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Wavy Dico Jr Mesh Cap - Black3.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\University Felt Varsity Jacket - Black8.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Wavy Dico Jr Mesh Cap - Black1.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\University Felt Varsity Jacket - Black9.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\University Felt Varsity Jacket - Black7.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\University Felt Varsity Jacket - Black6.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\University Felt Varsity Jacket - Black5.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\University Felt Varsity Jacket - Black4.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\University Felt Varsity Jacket - Black3.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\University Felt Varsity Jacket - Black2.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\University Felt Varsity Jacket - Black1.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Striped Script Logo Shorts - Grey8.jpg
+[12-Nov-2025 16:11:01 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Striped Script Logo Shorts - Grey7.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Striped Script Logo Shorts - Grey6.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Striped Script Logo Shorts - Grey2.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Striped Script Logo Shorts - Grey5.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Striped Script Logo Shorts - Grey4.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Striped Script Logo Shorts - Grey1.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Striped Script Logo Shorts - Grey3.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Red7.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Red4.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Red3.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Red6.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Red8.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Red5.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Red1.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Red2.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Blue7.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Blue6.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Blue4.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Blue5.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Blue3.jpg
+[12-Nov-2025 16:11:03 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\Saigon Star Big Mesh Football Jersey - Blue2.jpg
+[12-Nov-2025 16:11:10 UTC] DB image field present but not found in assets/images.
+[12-Nov-2025 16:11:10 UTC] DB image field present but not found in assets/images.
+[12-Nov-2025 16:11:10 UTC] DB image field present but not found in assets/images.
+[12-Nov-2025 16:11:10 UTC] DB image field present but not found in assets/images.
+[12-Nov-2025 16:11:10 UTC] DB image field present but not found in assets/images.
+[12-Nov-2025 16:11:10 UTC] DB image field present but not found in assets/images.
+[12-Nov-2025 16:11:10 UTC] Found matchesRel: AoKhoacGioNam Vaidutruotnuoc.jpg
+[12-Nov-2025 16:11:10 UTC] Found matchesWith1: AoKhoacGioNam Double Stripes-1.jpg
+[12-Nov-2025 16:11:10 UTC] Found matchesWith1: AoKhoacGioNam Double Stripes-1.jpg
+[12-Nov-2025 16:11:10 UTC] Found matchesWith1: AoKhoacGioNam Double Stripes-1.jpg
+[12-Nov-2025 16:11:10 UTC] Found matchesWith1: AoKhoacGioNam Double Stripes-1.jpg
+[12-Nov-2025 16:11:10 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\tops (1).jpg
+[12-Nov-2025 16:11:10 UTC] Found matchesWith1: AoKhoacGioNam Double Stripes-1.jpg
+[12-Nov-2025 16:11:10 UTC] Serving DB filename candidate: C:\laragon\www\clothing_store\assets\images\website-banner-2.jpg
